@@ -1,0 +1,154 @@
+{
+  "generatedFrom": "art/generated/raw",
+  "widths": {
+    "normal": 720,
+    "small": 280
+  },
+  "items": [
+    {
+      "look": "frost",
+      "stage": "baby",
+      "file": "public/portraits/frost/baby.webp",
+      "small": "public/portraits/frost/baby-sm.webp",
+      "bytes": 44674,
+      "smallBytes": 12938
+    },
+    {
+      "look": "frost",
+      "stage": "child",
+      "file": "public/portraits/frost/child.webp",
+      "small": "public/portraits/frost/child-sm.webp",
+      "bytes": 54962,
+      "smallBytes": 14956
+    },
+    {
+      "look": "frost",
+      "stage": "teen",
+      "file": "public/portraits/frost/teen.webp",
+      "small": "public/portraits/frost/teen-sm.webp",
+      "bytes": 61484,
+      "smallBytes": 17658
+    },
+    {
+      "look": "frost",
+      "stage": "young",
+      "file": "public/portraits/frost/young.webp",
+      "small": "public/portraits/frost/young-sm.webp",
+      "bytes": 70064,
+      "smallBytes": 18894
+    },
+    {
+      "look": "frost",
+      "stage": "adult",
+      "file": "public/portraits/frost/adult.webp",
+      "small": "public/portraits/frost/adult-sm.webp",
+      "bytes": 68382,
+      "smallBytes": 14630
+    },
+    {
+      "look": "frost",
+      "stage": "elder",
+      "file": "public/portraits/frost/elder.webp",
+      "small": "public/portraits/frost/elder-sm.webp",
+      "bytes": 96646,
+      "smallBytes": 22106
+    },
+    {
+      "look": "chestnut",
+      "stage": "baby",
+      "file": "public/portraits/chestnut/baby.webp",
+      "small": "public/portraits/chestnut/baby-sm.webp",
+      "bytes": 62004,
+      "smallBytes": 12588
+    },
+    {
+      "look": "chestnut",
+      "stage": "child",
+      "file": "public/portraits/chestnut/child.webp",
+      "small": "public/portraits/chestnut/child-sm.webp",
+      "bytes": 66304,
+      "smallBytes": 14758
+    },
+    {
+      "look": "chestnut",
+      "stage": "teen",
+      "file": "public/portraits/chestnut/teen.webp",
+      "small": "public/portraits/chestnut/teen-sm.webp",
+      "bytes": 85932,
+      "smallBytes": 15630
+    },
+    {
+      "look": "chestnut",
+      "stage": "young",
+      "file": "public/portraits/chestnut/young.webp",
+      "small": "public/portraits/chestnut/young-sm.webp",
+      "bytes": 65168,
+      "smallBytes": 15440
+    },
+    {
+      "look": "chestnut",
+      "stage": "adult",
+      "file": "public/portraits/chestnut/adult.webp",
+      "small": "public/portraits/chestnut/adult-sm.webp",
+      "bytes": 62484,
+      "smallBytes": 12492
+    },
+    {
+      "look": "chestnut",
+      "stage": "elder",
+      "file": "public/portraits/chestnut/elder.webp",
+      "small": "public/portraits/chestnut/elder-sm.webp",
+      "bytes": 71636,
+      "smallBytes": 13166
+    },
+    {
+      "look": "slate",
+      "stage": "baby",
+      "file": "public/portraits/slate/baby.webp",
+      "small": "public/portraits/slate/baby-sm.webp",
+      "bytes": 64794,
+      "smallBytes": 14088
+    },
+    {
+      "look": "slate",
+      "stage": "child",
+      "file": "public/portraits/slate/child.webp",
+      "small": "public/portraits/slate/child-sm.webp",
+      "bytes": 72726,
+      "smallBytes": 14956
+    },
+    {
+      "look": "slate",
+      "stage": "teen",
+      "file": "public/portraits/slate/teen.webp",
+      "small": "public/portraits/slate/teen-sm.webp",
+      "bytes": 40280,
+      "smallBytes": 10230
+    },
+    {
+      "look": "slate",
+      "stage": "young",
+      "file": "public/portraits/slate/young.webp",
+      "small": "public/portraits/slate/young-sm.webp",
+      "bytes": 78884,
+      "smallBytes": 15518
+    },
+    {
+      "look": "slate",
+      "stage": "adult",
+      "file": "public/portraits/slate/adult.webp",
+      "small": "public/portraits/slate/adult-sm.webp",
+      "bytes": 67642,
+      "smallBytes": 12482
+    },
+    {
+      "look": "slate",
+      "stage": "elder",
+      "file": "public/portraits/slate/elder.webp",
+      "small": "public/portraits/slate/elder-sm.webp",
+      "bytes": 81528,
+      "smallBytes": 15040
+    }
+  ],
+  "updatedAt": "2026-12-22T16:30:28.371Z"
+}
