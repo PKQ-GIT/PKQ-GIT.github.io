@@ -148,7 +148,247 @@
       "small": "public/portraits/slate/elder-sm.webp",
       "bytes": 81528,
       "smallBytes": 15040
+    },
+    {
+      "look": "honey",
+      "stage": "baby",
+      "file": "public/portraits/honey/baby.webp",
+      "small": "public/portraits/honey/baby-sm.webp",
+      "bytes": 77320,
+      "smallBytes": 17614
+    },
+    {
+      "look": "honey",
+      "stage": "child",
+      "file": "public/portraits/honey/child.webp",
+      "small": "public/portraits/honey/child-sm.webp",
+      "bytes": 60344,
+      "smallBytes": 13962
+    },
+    {
+      "look": "honey",
+      "stage": "teen",
+      "file": "public/portraits/honey/teen.webp",
+      "small": "public/portraits/honey/teen-sm.webp",
+      "bytes": 72760,
+      "smallBytes": 17246
+    },
+    {
+      "look": "honey",
+      "stage": "young",
+      "file": "public/portraits/honey/young.webp",
+      "small": "public/portraits/honey/young-sm.webp",
+      "bytes": 103344,
+      "smallBytes": 19534
+    },
+    {
+      "look": "honey",
+      "stage": "adult",
+      "file": "public/portraits/honey/adult.webp",
+      "small": "public/portraits/honey/adult-sm.webp",
+      "bytes": 77430,
+      "smallBytes": 18514
+    },
+    {
+      "look": "honey",
+      "stage": "elder",
+      "file": "public/portraits/honey/elder.webp",
+      "small": "public/portraits/honey/elder-sm.webp",
+      "bytes": 67116,
+      "smallBytes": 11750
+    },
+    {
+      "look": "rose",
+      "stage": "baby",
+      "file": "public/portraits/rose/baby.webp",
+      "small": "public/portraits/rose/baby-sm.webp",
+      "bytes": 65596,
+      "smallBytes": 13958
+    },
+    {
+      "look": "rose",
+      "stage": "child",
+      "file": "public/portraits/rose/child.webp",
+      "small": "public/portraits/rose/child-sm.webp",
+      "bytes": 73780,
+      "smallBytes": 14746
+    },
+    {
+      "look": "rose",
+      "stage": "teen",
+      "file": "public/portraits/rose/teen.webp",
+      "small": "public/portraits/rose/teen-sm.webp",
+      "bytes": 77190,
+      "smallBytes": 17298
+    },
+    {
+      "look": "rose",
+      "stage": "young",
+      "file": "public/portraits/rose/young.webp",
+      "small": "public/portraits/rose/young-sm.webp",
+      "bytes": 60790,
+      "smallBytes": 12260
+    },
+    {
+      "look": "rose",
+      "stage": "adult",
+      "file": "public/portraits/rose/adult.webp",
+      "small": "public/portraits/rose/adult-sm.webp",
+      "bytes": 71950,
+      "smallBytes": 12296
+    },
+    {
+      "look": "rose",
+      "stage": "elder",
+      "file": "public/portraits/rose/elder.webp",
+      "small": "public/portraits/rose/elder-sm.webp",
+      "bytes": 64854,
+      "smallBytes": 13090
+    },
+    {
+      "look": "ink",
+      "stage": "baby",
+      "file": "public/portraits/ink/baby.webp",
+      "small": "public/portraits/ink/baby-sm.webp",
+      "bytes": 77680,
+      "smallBytes": 15080
+    },
+    {
+      "look": "ink",
+      "stage": "child",
+      "file": "public/portraits/ink/child.webp",
+      "small": "public/portraits/ink/child-sm.webp",
+      "bytes": 74510,
+      "smallBytes": 16492
+    },
+    {
+      "look": "ink",
+      "stage": "teen",
+      "file": "public/portraits/ink/teen.webp",
+      "small": "public/portraits/ink/teen-sm.webp",
+      "bytes": 95932,
+      "smallBytes": 18356
+    },
+    {
+      "look": "ink",
+      "stage": "young",
+      "file": "public/portraits/ink/young.webp",
+      "small": "public/portraits/ink/young-sm.webp",
+      "bytes": 104516,
+      "smallBytes": 21096
+    },
+    {
+      "look": "ink",
+      "stage": "adult",
+      "file": "public/portraits/ink/adult.webp",
+      "small": "public/portraits/ink/adult-sm.webp",
+      "bytes": 82580,
+      "smallBytes": 17198
+    },
+    {
+      "look": "ink",
+      "stage": "elder",
+      "file": "public/portraits/ink/elder.webp",
+      "small": "public/portraits/ink/elder-sm.webp",
+      "bytes": 126096,
+      "smallBytes": 26572
+    },
+    {
+      "look": "ash",
+      "stage": "baby",
+      "file": "public/portraits/ash/baby.webp",
+      "small": "public/portraits/ash/baby-sm.webp",
+      "bytes": 70702,
+      "smallBytes": 10190
+    },
+    {
+      "look": "ash",
+      "stage": "child",
+      "file": "public/portraits/ash/child.webp",
+      "small": "public/portraits/ash/child-sm.webp",
+      "bytes": 85740,
+      "smallBytes": 17806
+    },
+    {
+      "look": "ash",
+      "stage": "teen",
+      "file": "public/portraits/ash/teen.webp",
+      "small": "public/portraits/ash/teen-sm.webp",
+      "bytes": 73620,
+      "smallBytes": 14638
+    },
+    {
+      "look": "ash",
+      "stage": "young",
+      "file": "public/portraits/ash/young.webp",
+      "small": "public/portraits/ash/young-sm.webp",
+      "bytes": 72628,
+      "smallBytes": 16444
+    },
+    {
+      "look": "ash",
+      "stage": "adult",
+      "file": "public/portraits/ash/adult.webp",
+      "small": "public/portraits/ash/adult-sm.webp",
+      "bytes": 84022,
+      "smallBytes": 17584
+    },
+    {
+      "look": "ash",
+      "stage": "elder",
+      "file": "public/portraits/ash/elder.webp",
+      "small": "public/portraits/ash/elder-sm.webp",
+      "bytes": 89806,
+      "smallBytes": 16196
+    },
+    {
+      "look": "spruce",
+      "stage": "baby",
+      "file": "public/portraits/spruce/baby.webp",
+      "small": "public/portraits/spruce/baby-sm.webp",
+      "bytes": 69266,
+      "smallBytes": 12278
+    },
+    {
+      "look": "spruce",
+      "stage": "child",
+      "file": "public/portraits/spruce/child.webp",
+      "small": "public/portraits/spruce/child-sm.webp",
+      "bytes": 64506,
+      "smallBytes": 14130
+    },
+    {
+      "look": "spruce",
+      "stage": "teen",
+      "file": "public/portraits/spruce/teen.webp",
+      "small": "public/portraits/spruce/teen-sm.webp",
+      "bytes": 73110,
+      "smallBytes": 14490
+    },
+    {
+      "look": "spruce",
+      "stage": "young",
+      "file": "public/portraits/spruce/young.webp",
+      "small": "public/portraits/spruce/young-sm.webp",
+      "bytes": 93646,
+      "smallBytes": 18480
+    },
+    {
+      "look": "spruce",
+      "stage": "adult",
+      "file": "public/portraits/spruce/adult.webp",
+      "small": "public/portraits/spruce/adult-sm.webp",
+      "bytes": 77484,
+      "smallBytes": 15804
+    },
+    {
+      "look": "spruce",
+      "stage": "elder",
+      "file": "public/portraits/spruce/elder.webp",
+      "small": "public/portraits/spruce/elder-sm.webp",
+      "bytes": 98290,
+      "smallBytes": 19044
     }
   ],
-  "updatedAt": "2026-12-22T16:30:28.371Z"
+  "updatedAt": "2026-12-23T14:55:01.150Z"
 }
